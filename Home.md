@@ -5,4 +5,4 @@ Some features on the roadmap:
 
 * update the API for splitplot designs, so the user doesn't have to do as much mental math. You will only have to specify the # of blocks, total runs
 
-* change API for eval_design_mc to specialize in GLMs. You won't have to provide random generating functions, just the name of your GLM family. This will require some code refactoring, but that is necessary because I don't think we handle block noise properly for GLMs apart from linear models.
+* change API for eval_design_mc to specialize in GLMs. You won't have to provide random generating functions, just the name of your GLM family.
